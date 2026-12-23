@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1160" viewBox="0 0 1680 1160">
+<title>Smart Greenhouse — ESP32 control schematic</title>
+<rect x="0" y="0" width="1680" height="1160" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="22" y="22" width="1636" height="1116" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M431 22v10 M431 1138v-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840 22v10 M840 1138v-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1249 22v10 M1249 1138v-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 281h10 M1658 281h-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 540h10 M1658 540h-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22 799h10 M1658 799h-10" stroke="#465c6d" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="67" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#465c6d" font-weight="700" text-anchor="start">SENSOR INTERFACES</text>
+<path d="M65 79h485" stroke="#a8b8c2" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="624" y="67" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#465c6d" font-weight="700" text-anchor="start">CONTROLLER</text>
+<path d="M624 79h432" stroke="#a8b8c2" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1130" y="67" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#465c6d" font-weight="700" text-anchor="start">DRIVER INPUTS</text>
+<path d="M1130 79h485" stroke="#a8b8c2" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="624" y="120" width="432" height="887" fill="#f3f7fa" stroke="#182e42" stroke-width="2.8"/>
+<text x="840" y="156" font-family="Arial,Helvetica,sans-serif" font-size="29" fill="#143a53" font-weight="700" text-anchor="middle">ESP32 DevKit</text>
+<text x="840" y="183" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#465c6d" font-weight="700" text-anchor="middle">U1   /   3.3 V LOGIC</text>
+<path d="M645 198H1035" stroke="#bbccd5" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840 1007v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="992" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#465c6d" font-weight="700" text-anchor="middle">GND</text>
+<path d="M677 120v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="694" y="111" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<rect x="96" y="206" width="292" height="100" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 206v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="197" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<path d="M126 306v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="227" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">U2</text>
+<text x="114" y="253" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">BME280</text>
+<text x="114" y="278" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Climate  /  0x76</text>
+<rect x="96" y="362" width="292" height="100" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 362v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="353" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<path d="M126 462v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="383" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">U3</text>
+<text x="114" y="409" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">BH1750</text>
+<text x="114" y="434" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Light  /  0x23</text>
+<text x="370" y="241" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">SDA</text>
+<text x="370" y="283" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">SCL</text>
+<text x="370" y="397" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">SDA</text>
+<text x="370" y="439" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">SCL</text>
+<path d="M388 235H624 M464 235V391H388" stroke="#087369" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 277H454Q464 257 474 277H624 M532 277V433H388" stroke="#ffffff" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 277H454Q464 257 474 277H624 M532 277V433H388" stroke="#087369" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="235" r="4.8" fill="#087369" stroke="#087369" stroke-width="2"/>
+<circle cx="532" cy="277" r="4.8" fill="#087369" stroke="#087369" stroke-width="2"/>
+<circle cx="388" cy="235" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<circle cx="388" cy="277" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<circle cx="388" cy="391" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<circle cx="388" cy="433" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<text x="644" y="242" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO21</text>
+<text x="759" y="242" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#087369" font-weight="700" text-anchor="start">SDA</text>
+<circle cx="624" cy="235" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<text x="644" y="284" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO22</text>
+<text x="759" y="284" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#087369" font-weight="700" text-anchor="start">SCL</text>
+<circle cx="624" cy="277" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<text x="644" y="317" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">I²C  /  400 kHz</text>
+<rect x="96" y="523" width="292" height="100" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 623v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="544" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">U4</text>
+<text x="114" y="570" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">HC-SR04</text>
+<text x="114" y="595" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Tank distance</text>
+<text x="370" y="558" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">TRIG</text>
+<text x="370" y="600" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">ECHO</text>
+<path d="M388 552H624" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="552" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M404 552l13 -6v12Z" fill="#215b99"/>
+<text x="644" y="559" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO32</text>
+<text x="759" y="559" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="start">OUT</text>
+<circle cx="624" cy="552" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M388 594H624" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="594" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M608 594l-13 -6v12Z" fill="#215b99"/>
+<text x="644" y="601" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO33</text>
+<text x="759" y="601" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="start">IN</text>
+<circle cx="624" cy="594" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M388 724H624" stroke="#087369" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="724" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<path d="M608 724l-13 -6v12Z" fill="#087369"/>
+<text x="644" y="731" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO39</text>
+<text x="759" y="731" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#087369" font-weight="700" text-anchor="start">ADC</text>
+<circle cx="624" cy="724" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<path d="M388 844H624" stroke="#087369" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="844" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<path d="M608 844l-13 -6v12Z" fill="#087369"/>
+<text x="644" y="851" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO34</text>
+<text x="759" y="851" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#087369" font-weight="700" text-anchor="start">ADC</text>
+<circle cx="624" cy="844" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<path d="M388 964H624" stroke="#087369" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="964" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<path d="M608 964l-13 -6v12Z" fill="#087369"/>
+<text x="644" y="971" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="start">GPIO36</text>
+<text x="759" y="971" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#087369" font-weight="700" text-anchor="start">ADC</text>
+<circle cx="624" cy="964" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<rect x="421" y="579" width="162" height="30" fill="#ffffff" stroke="#215b99" stroke-width="1.8"/>
+<text x="502" y="600" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">3.3 V interface</text>
+<rect x="96" y="687" width="292" height="74" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 687v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="678" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<path d="M126 761v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="708" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">S1</text>
+<text x="114" y="721" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">Soil moisture</text>
+<text x="114" y="746" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Probe module</text>
+<text x="370" y="730" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">AO</text>
+<circle cx="388" cy="724" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<rect x="96" y="807" width="292" height="74" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 807v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="798" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<path d="M126 881v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="828" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">S2</text>
+<text x="114" y="841" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">TEMT6000</text>
+<text x="114" y="866" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Outdoor light</text>
+<text x="370" y="850" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">AO</text>
+<circle cx="388" cy="844" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<rect x="96" y="927" width="292" height="74" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<path d="M126 927v-15m-10 0h20" stroke="#9c3f28" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="918" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#9c3f28" font-weight="700" text-anchor="start">+3V3</text>
+<path d="M126 1001v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="948" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="end">S3</text>
+<text x="114" y="961" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#182e42" font-weight="700" text-anchor="start">Water level</text>
+<text x="114" y="986" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Mist reservoir</text>
+<text x="370" y="970" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="end">AO</text>
+<circle cx="388" cy="964" r="4" fill="#ffffff" stroke="#087369" stroke-width="2"/>
+<rect x="1292" y="206" width="292" height="100" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="226" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">U5</text>
+<path d="M1556 306v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="253" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">L298N</text>
+<text x="1366" y="278" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Grow light</text>
+<path d="M1056 235H1292" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="242" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO18</text>
+<text x="924" y="242" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="end">PWM</text>
+<circle cx="1056" cy="235" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M1276 235l-13 -6v12Z" fill="#215b99"/>
+<circle cx="1292" cy="235" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<text x="1309" y="241" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN1</text>
+<text x="1174" y="225" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">Blue  /  2 kHz</text>
+<path d="M1056 277H1292" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="284" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO19</text>
+<text x="924" y="284" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="end">PWM</text>
+<circle cx="1056" cy="277" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M1276 277l-13 -6v12Z" fill="#215b99"/>
+<circle cx="1292" cy="277" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<text x="1309" y="283" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN2</text>
+<text x="1174" y="267" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">Red  /  2 kHz</text>
+<rect x="1292" y="373" width="292" height="78" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="393" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">U6</text>
+<path d="M1556 451v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="409" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">Water pump</text>
+<text x="1366" y="434" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">MOSFET driver</text>
+<path d="M1056 412H1292" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="419" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO26</text>
+<text x="924" y="419" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="end">PWM</text>
+<circle cx="1056" cy="412" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M1276 412l-13 -6v12Z" fill="#215b99"/>
+<circle cx="1292" cy="412" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<text x="1309" y="418" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN</text>
+<text x="1174" y="402" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">1 kHz</text>
+<rect x="1292" y="508" width="292" height="78" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="528" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">U7</text>
+<path d="M1556 586v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="544" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">DC fan</text>
+<text x="1366" y="569" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">MOSFET driver</text>
+<path d="M1056 547H1292" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="554" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO25</text>
+<text x="924" y="554" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="end">PWM</text>
+<circle cx="1056" cy="547" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M1276 547l-13 -6v12Z" fill="#215b99"/>
+<circle cx="1292" cy="547" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<text x="1309" y="553" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN</text>
+<text x="1174" y="537" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">25 kHz</text>
+<rect x="1292" y="643" width="292" height="78" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="663" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">U8</text>
+<path d="M1556 721v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="679" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">Heating pad</text>
+<text x="1366" y="704" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">MOSFET driver</text>
+<path d="M1056 682H1292" stroke="#215b99" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="689" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO27</text>
+<text x="924" y="689" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#215b99" font-weight="700" text-anchor="end">PWM</text>
+<circle cx="1056" cy="682" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<path d="M1276 682l-13 -6v12Z" fill="#215b99"/>
+<circle cx="1292" cy="682" r="4" fill="#ffffff" stroke="#215b99" stroke-width="2"/>
+<text x="1309" y="688" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN</text>
+<text x="1174" y="672" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#215b99" font-weight="700" text-anchor="middle">1 kHz</text>
+<rect x="1292" y="784" width="292" height="78" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="804" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">K1</text>
+<path d="M1556 862v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="820" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">Irrigation valve</text>
+<text x="1366" y="845" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Relay channel</text>
+<path d="M1056 823H1292" stroke="#9a5316" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="830" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO14</text>
+<text x="924" y="830" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#9a5316" font-weight="700" text-anchor="end">OUT</text>
+<circle cx="1056" cy="823" r="4" fill="#ffffff" stroke="#9a5316" stroke-width="2"/>
+<path d="M1276 823l-13 -6v12Z" fill="#9a5316"/>
+<circle cx="1292" cy="823" r="4" fill="#ffffff" stroke="#9a5316" stroke-width="2"/>
+<text x="1309" y="829" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN</text>
+<text x="1174" y="813" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#9a5316" font-weight="700" text-anchor="middle">Active low</text>
+<rect x="1292" y="915" width="292" height="78" fill="#ffffff" stroke="#182e42" stroke-width="2"/>
+<text x="1597" y="935" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="start">K2</text>
+<path d="M1556 993v14m-12 0h24m-20 5h16m-12 5h8" stroke="#465c6d" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1366" y="951" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">Fill valve</text>
+<text x="1366" y="976" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#465c6d" font-weight="400" text-anchor="start">Relay channel</text>
+<path d="M1056 954H1292" stroke="#9a5316" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035" y="961" font-family="DejaVu Sans Mono,monospace" font-size="20" fill="#143a53" font-weight="700" text-anchor="end">GPIO13</text>
+<text x="924" y="961" font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#9a5316" font-weight="700" text-anchor="end">OUT</text>
+<circle cx="1056" cy="954" r="4" fill="#ffffff" stroke="#9a5316" stroke-width="2"/>
+<path d="M1276 954l-13 -6v12Z" fill="#9a5316"/>
+<circle cx="1292" cy="954" r="4" fill="#ffffff" stroke="#9a5316" stroke-width="2"/>
+<text x="1309" y="960" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#182e42" font-weight="700" text-anchor="start">IN</text>
+<text x="1174" y="944" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#9a5316" font-weight="700" text-anchor="middle">Active low</text>
+<path d="M22 1046H1658 M944 1046V1138 M1460 1046V1138" stroke="#182e42" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="1086" font-family="Arial,Helvetica,sans-serif" font-size="31" fill="#143a53" font-weight="700" text-anchor="start">Smart Greenhouse</text>
+<text x="56" y="1117" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#465c6d" font-weight="400" text-anchor="start">ESP32 control schematic</text>
+<text x="972" y="1083" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#182e42" font-weight="700" text-anchor="start">Control signals only  /  Common ground</text>
+<text x="972" y="1113" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#465c6d" font-weight="400" text-anchor="start">A 5 V ECHO requires level shifting to 3.3 V.</text>
+<text x="1559" y="1084" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#465c6d" font-weight="700" text-anchor="middle">SHEET</text>
+<text x="1559" y="1116" font-family="DejaVu Sans Mono,monospace" font-size="22" fill="#182e42" font-weight="700" text-anchor="middle">01 / 01</text>
+</svg>
